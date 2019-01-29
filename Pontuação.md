@@ -41,6 +41,19 @@ _Por exemplo: Atividade de “Realização de um Meetup”_
 
 _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que investe bastante tempo para estudar o conteúdo, reunir e preparar material atualizado. Consideramos também a relevância da atividade para GOBlockchain, por levar conhecimento para as pessoas e divulgar a marca. Vale mais pontos do que realizar um curso pago porque a pessoa não está sendo remunerada para realizar o meetup._ 
 
+<table width="1050" border="4" style="margin-left: 15vmin">
+
+<tr>
+                        <th><br>
+                            <center> &nbsp;Pontos</center>&nbsp;&nbsp;
+                            <br></th>
+                        <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; GOBlockchain &nbsp;</th>
+                        <th>&nbsp GOEDucation &nbsp;</th>
+                        <th>&nbsp GOSolutions &nbsp;</th>
+                        <th>&nbsp GOLabs &nbsp;</th>
+                    </tr>
+                    <tr>
+
 ### Saiba mais sobre o sistema de pontuação.
   _Acesse:_ [GOPontuação](https://www.goblockchain.io/app/gopontuacao.html)
 
