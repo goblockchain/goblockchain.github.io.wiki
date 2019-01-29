@@ -2,6 +2,8 @@
 *Esta página nos permite falar sobre como funciona o sistema de pontuação dos Colaboradores da GOBlockchain.*
 
 
+
+
  
 #  &nbsp;GOPontuação
 
@@ -11,15 +13,37 @@
 
 > *Estamos aprendendo e evoluindo o modelo de negócio da GoBlockchain e assim como o próprio Blockchain "estamos em construção". Desta forma, estamos abertos a sugestões e vamos realizar os ajustes necessários que fizerem sentido para aprimorar nosso negócio. O modelo proposto será testado e validado em testnet.*
 
+<br>
+
+![](https://lh4.googleusercontent.com/wMMR2y0MQhfXMcGaNy597Cnw8EeZ69m92nr9cwUfvpjpEMVCdtksMlX2KTI-acmAHDPSF4uLFZxRQdTKie3-trhrKxNVZSZ7J9-4g1xQteLejOkgO2GvA8c4nzx_bVho8Z_XG3lU)
+
+<br>
+
 
 ## &nbsp;&nbsp;Pontuação como funciona?
  
-*Todo colaborador recebe pontos pela execução de tarefas (**mineração por proof-of-work**). Os pontos seguem a sequência de fibonacci.*
 
 *A **GOBlockchain** atua de acordo com os fundamentos da blockchain entre eles a descentralização, a conexão **peer-to-peer** (ponto a ponto), o consenso e a prova de trabalho (proof-of-work). O colaborador é recompensado quando  realiza uma atividade de forma completa e correta.*
+<br>
+
+![](https://lh5.googleusercontent.com/iNohCvmQ06DIUvOkFYtNTnYL78dw7x5mvHh53VCL_ep-xAQPUN6y-gJvAKnJc3MowR0UBSH77aPhEczHn5NeZwkNNldHzTnMbKvKw-kAMSIF2N45ys-rftczHxVlrNzo3eWm8DBA)
+
+<br>
 
 
-## &nbsp;&nbsp;Finalidade dos Pontos
+*Todo colaborador recebe pontos pela execução de tarefas (**mineração por proof-of-work**). Os pontos seguem a sequência de fibonacci.*
+
+<br>
+
+![](https://lh3.googleusercontent.com/onhjQxkTHqSzuWFHTW3maPEHRbJY6ZkhDa9dkiQuti1Omadq9zlDUH9Mya-aNCjdPojTu7ydaJ4QpLwzyzw0B6a1D3ber1Sy1Kk8xAW3ilJ_il4ZJYNq1bbaxIn0gjAkK0X1-kC0)
+
+<br>
+
+### Saiba mais sobre a Sequência de Fibonacci:
+[Wikipedia](https://pt.wikipedia.org/wiki/Sequ%C3%AAncia_de_Fibonacci)<br>
+[Youtube](https://www.youtube.com/watch?v=eVbOxWVC_GY)
+
+## &nbsp;Finalidade dos Pontos
 
 
 _Os pontos são sugeridos na criação da atividade e efetivamente atribuídos ao colaborador após a validação das atividades._
@@ -27,10 +51,40 @@ _Os pontos são sugeridos na criação da atividade e efetivamente atribuídos a
 _A validação das atividades realizadas e a confirmação da quantidade de pontos atribuídos àquela atividade, são atribuições de todos colaboradores envolvidos na mesma Frente de Trabalho._
 _A validação deve ser feita logo após encerramento da sprint e quando necessário utilizar a ferramenta de votação para chegar ao consenso._
 
+<br>
 
-## &nbsp;&nbsp;&nbsp;Reputação
+## Validação dos Pontos
+
+_Os pontos são sugeridos na criação da atividade e efetivamente atribuídos ao colaborador após a validação das atividades._
+
+_A validação das atividades realizadas e a confirmação da quantidade de pontos atribuídos àquela atividade, são atribuições de todos colaboradores envolvidos na mesma Frente de Trabalho._
+
+_A validação deve ser feita logo após encerramento da sprint e quando necessário utilizar a ferramenta de votação para chegar ao consenso._
+
+### Saiba mais sobre Frentes de Trabalho e Votação:
+
+[Guia de Votação](https://docs.google.com/document/d/1hqcSqEZBm4PmMnJhdYN8C6PqeAYj217eiFdzEzSB79w/edit?usp=sharing)
+
+<br>
+
+ ## &nbsp;&nbsp;&nbsp;Reputação
 
 _Para participar de um projetos na GOSolutions, GOLabs e GOHive, é preciso ser um colaborador na GOBlockchain com Reputação Interna elevada. Os demais colaboradores irão considerar sua Reputação Interna na GOBlockchain para avaliar sua participação nos projetos._
+
+
+## Reputação Interna
+
+_Os pontos obtidos são convertidos em Reputação Interna <strong>(proof-of-stake)</atrong>_
+
+_A Reputação Interna é afetada positivamente ou negativamente de acordo com o impacto no resultado | qualidade | velocidade da execução das tarefas._
+
+
+## Reputação Externa
+
+_A experiência anterior de um colaborador, obtida de forma externa à GOBlockchain, é considerada Reputação Externa no momento do Onboarding, mas não implica em acréscimo automático de de Reputação Interna dentro da organização._
+
+_Sua Reputação Externa também pode ser considerada na avaliação dos demais colaboradores, porém você ainda precisará ser um colaborador e ter Reputação Interna para participar de qualquer iniciativa na GOBlockchain._
+
 
 
 ## &nbsp;&nbsp;Referência dos Pontos
@@ -43,12 +97,13 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
 
 
 
-<table width="1050" border="4" style="margin-left: 25vmin">
+<table width="1050" border="4" style="margin-left: 15vmin">
 
 <tr>
   <th><br>
    <center> &nbsp;Pontos</center>&nbsp;&nbsp;
-   <br></th>
+   <br>
+  </th>
    <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; GOBlockchain &nbsp;</th>
    <th>&nbsp; GOEDucation &nbsp;</th>
    <th>&nbsp; GOSolutions &nbsp;</th>
@@ -59,9 +114,9 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
   <td>
     &nbsp;&nbsp;<strong>MKT Divulgação Virtual da GO</strong>&nbsp;<br>&nbsp;&nbsp;Publicação
     &nbsp;nas redes sociais<br> 
-     &nbsp;&nbsp;da GO e
-   Citação da GO em<br> &nbsp;&nbsp;artigos ou redes pessoais
-  <br>&nbsp;(por divulgação)
+    &nbsp;&nbsp;da GO e
+    Citação da GO em<br> &nbsp;&nbsp;artigos ou redes pessoais<br>
+    &nbsp;(por divulgação).
   </td>
   <td>
     &nbsp;
@@ -112,33 +167,31 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
        &nbsp;&nbsp;Sugestão <br>
        &nbsp;&nbsp;de produto (Quando<br>
        &nbsp;&nbsp;desenvolvimento<br>
-       &nbsp;&nbsp;&nbsp;iniciado)
-
+       &nbsp;&nbsp;&nbsp;iniciado)<br>
     </td>
 </tr>
 <tr>
-   <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp 3
-   </td>
-   <td>
-   <br>
-     &nbsp;<strong> MKT Divulgação Virtual da GO</strong><br>
-     &nbsp;&nbsp;Criação de peças promocionais,<br>
-     &nbsp;&nbsp;Vídeos, Banners.<br>
-     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Redes
-     Sociais</strong>.<br>
-     &nbsp;&nbsp;Criação e Manutenção de perfil<br>
-     &nbsp;&nbsp;da GO não inclui WebSite.<br>
-     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Documentos</strong>.<br>
-     &nbsp;&nbsp;Atualizações em documentos<br>
-     &nbsp;&nbsp;Criação e disponibilização de &nbsp;&nbsp;templates.<br>
-     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>MKT Divulgação</strong><br>
-     &nbsp;&nbsp;Criação de camisetas, cartões<br>
-     &nbsp;&nbsp;de visita.
-
-    <br><br>
-
-   </td>
-   <td>
+    <td>
+     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3
+    </td>
+    <td>
+     <br>
+       &nbsp;<strong> MKT Divulgação Virtual da GO</strong><br>
+       &nbsp;&nbsp;Criação de peças promocionais,<br>
+       &nbsp;&nbsp;Vídeos, Banners.<br>
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Redes
+       Sociais</strong>.<br>
+       &nbsp;&nbsp;Criação e Manutenção de perfil<br>
+       &nbsp;&nbsp;da GO não inclui WebSite.<br>
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Documentos</strong>.<br>
+       &nbsp;&nbsp;Atualizações em documentos<br>
+       &nbsp;&nbsp;Criação e disponibilização de &nbsp;&nbsp;templates.<br>
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>MKT Divulgação</strong><br>
+       &nbsp;&nbsp;Criação de camisetas, cartões<br>
+       &nbsp;&nbsp;de visita.
+     <br><br>
+    </td>
+    <td>
        &nbsp;&nbsp;&nbsp;&nbsp;<strong>Evangelização</strong><br>
        &nbsp;&nbsp;Produção de Artigos.<br>
        &nbsp;&nbsp;Publicação no <br>
@@ -441,9 +494,6 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
 </table>
 
 
-
-### Saiba mais sobre o sistema de pontuação.
-  _Acesse:_ [GOPontuação](https://www.goblockchain.io/app/gopontuacao.html)
 
 ## &nbsp;Quer participar da GO ?
 
