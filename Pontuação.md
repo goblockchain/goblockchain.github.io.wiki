@@ -97,7 +97,7 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
 
 
 
-<table width="1050" border="4">
+<table width="1150" border="4">
 
 <tr>
   <th><br>
