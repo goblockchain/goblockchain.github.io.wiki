@@ -97,7 +97,7 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
 
 
 
-<table width="1050" border="4" style="margin-left: 20vmin">
+<table width="1050" border="4">
 
 <tr>
   <th><br>
@@ -306,7 +306,7 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
   <td>
      &nbsp;&nbsp;&nbsp;&nbsp;13
   </td
-   <td>
+  <td>
       &nbsp;<strong>Governança</strong><br>
       &nbsp;&nbsp;Criação de processos.<br>
       &nbsp;&nbsp;Elaboração de documentação.<br>
