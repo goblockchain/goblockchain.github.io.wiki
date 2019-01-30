@@ -21,6 +21,15 @@
 
 <br>
 
+ <div class="jumbotron jumbotron_contribuir">
+            <div class="container">
+                <h1 class="active">Uma nova forma de recompensar!</h1>
+
+ </div>
+    
+  _<h3>Na GO os colaboradores constroem uma reputação através da pontuação que recebem pelas atividades desenvolvidas.</h3>_
+  
+<br><br>
 
 ## &nbsp;&nbsp;Pontuação como funciona?
  
