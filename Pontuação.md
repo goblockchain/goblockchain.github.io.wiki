@@ -97,7 +97,7 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
 
 
 
-<table width="1050" border="4" style="margin-left: 15vmin">
+<table width="1050" border="4" style="margin-left: 20vmin">
 
 <tr>
   <th><br>
@@ -130,7 +130,7 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
     &nbsp;&nbsp;Pauta. <br>
     &nbsp;&nbsp;Apresentação de<br>
     &nbsp;&nbsp;projeto.<br>
-    &nbsp;&nbsp;Definição e<br>
+    &nbsp;&nbsp;Definição e <br>
     &nbsp;&nbsp;acompanhamento <br>
     &nbsp;&nbsp;de atividades.<br>
   <br>                          
@@ -304,9 +304,9 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
 </tr>
 <tr>
   <td>
-     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13
+     &nbsp;&nbsp;&nbsp;&nbsp;13
   </td
-  <td>
+   <td>
       &nbsp;<strong>Governança</strong><br>
       &nbsp;&nbsp;Criação de processos.<br>
       &nbsp;&nbsp;Elaboração de documentação.<br>
@@ -316,8 +316,7 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
       &nbsp;&nbsp;Pesquisa de Mercado<br>
       &nbsp;&nbsp;Curadoria de conteúdo em todas<br>
       &nbsp;&nbsp;as fontes de informação da GO,<br>
-      &nbsp;&nbsp;inclusive redes sociais.<br>
-  <br>
+      &nbsp;&nbsp;inclusive redes sociais.<br><br>
   </td>
   <td>
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Meetups</strong><br>
@@ -329,7 +328,7 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
 
   </td>
   <td>
-  <br>
+   <br>
        &nbsp;&nbsp;<strong>Formalização</strong><br>
        &nbsp;&nbsp;Elaboração de<br>
        &nbsp;&nbsp;Proposta<br>
