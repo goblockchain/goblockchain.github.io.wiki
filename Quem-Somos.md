@@ -38,10 +38,18 @@ O foco da empresa agora é escalar por meio do uso de uma arquitetura convencion
 
 ### Framework Holo Agile<br><br>
 
-O sistema de governança da empresa recebeu o nome de Holo Agile, framework basicamente que une os valores da descentralização, com frameworks ágeis. A ideia é que ele permite escalar e atingir os objetivos de crescer 150% somente este ano, em relação ao seu ano de fundação.<br><br>
+O sistema de governança da empresa recebeu o nome de** Holo Agile**, framework basicamente que une os valores da descentralização, com frameworks ágeis. A ideia é que ele permite escalar e atingir os objetivos de crescer 150% somente este ano, em relação ao seu ano de fundação.<br><br>
 
 ![](https://www.sutherlandglobal.com/-/media/sutherland/images/blog-images/in-blog-image2-rti-ai-blockchain-bigdata.png?la=en&hash=E72033914B1A27C29BD3C0CC8256405FA584B6F3)
 <br><br>
 
-O Holo Agile pode ser aplicado em suas 3 frentes, criando assim projetos descentralizados e colaborativos como a GOBlockchain sempre desejou. “Nosso objetivo agora é contribuir para a Educação do Brasil, por isso criamos a Escola Descentralizada. &nbsp;[Acesse a nossa escola](www.escoladescentralizada.com.br)
+O Holo Agile pode ser aplicado em suas 3 frentes, criando assim projetos descentralizados e colaborativos como a GOBlockchain sempre desejou. _“Nosso objetivo agora é contribuir para a Educação do Brasil, por isso criamos a Escola Descentralizada"_. &nbsp;[Acesse nossa escola](http://escoladescentralizada.com.br/)
+<br><br>
+Leite relembra que, desde a concepção, todos os projetos de laboratório e das próprias dApps tiveram o código aberto no GitHub, sempre com a expectativa de contribuir com a comunidade e mostrar transparência.<br><br>
+
+### Democratização da Educação
+<br><br>
+
+Um dos produtos desenvolvidos pela GOLabs é a Escola Descentralizada, que também utiliza os fundamentos do Blockchain em seu modelo de atuação. Por meio de um mecanismo de pontuação, os professores podem realizar atividades para gerar pontuação, a ser trocada por um valor monetário. “Nosso objetivo é ajudar a democratizar a educação, melhorando o acesso e também a forma como os professores são remunerados”, explica Leite.<br><br>
+
 
