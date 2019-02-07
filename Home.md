@@ -78,11 +78,12 @@ Segundo estudo do Fórum Econômico Mundial, cerca de 10% do PIB global estará 
 Acesse [o nosso site](https://www.goblockchain.io/) e clique em **quero participar.**
 
 <br>
-## &nbsp;Dúvidas ou Sugestões?
+
+ ## &nbsp;Dúvidas ou Sugestões?
 
 [Entre em contato e vamos conversar.](https://www.goblockchain.io/)
 <br>
-### Informações para a imprensa
+ ## Informações para a imprensa
 
 
 _Renata Viana_
