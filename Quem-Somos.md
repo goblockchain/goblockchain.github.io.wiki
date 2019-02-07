@@ -15,7 +15,7 @@
 
 <br><br>
 
-A GOBlockchain, startup de tecnologia especializada em Blockchain e plataformas DLT, chega ao mercado com uma proposta inovadora: atuar em um modelo de governança horizontal e transparente, seguindo os fundamentos do próprio Blockchain como princípios de trabalho.
+A GOBlockchain, startup de tecnologia especializada em Blockchain e plataformas DLT,nasceu em 2017 com objetivo de impactar positivamente o ecossistema de Blockchain, chega ao mercado com uma proposta inovadora: atuar em um modelo de governança horizontal e transparente, seguindo os fundamentos do próprio Blockchain como princípios de trabalho.
 
 <br>
 
@@ -48,8 +48,38 @@ O Holo Agile pode ser aplicado em suas 3 frentes, criando assim projetos descent
 Leite relembra que, desde a concepção, todos os projetos de laboratório e das próprias dApps tiveram o código aberto no GitHub, sempre com a expectativa de contribuir com a comunidade e mostrar transparência.<br><br>
 
 ### Democratização da Educação
-<br><br>
+<br>
 
 Um dos produtos desenvolvidos pela GOLabs é a Escola Descentralizada, que também utiliza os fundamentos do Blockchain em seu modelo de atuação. Por meio de um mecanismo de pontuação, os professores podem realizar atividades para gerar pontuação, a ser trocada por um valor monetário. “Nosso objetivo é ajudar a democratizar a educação, melhorando o acesso e também a forma como os professores são remunerados”, explica Leite.<br><br>
 
+![](https://lh4.googleusercontent.com/5jDXxhk1PDKy2C78_LrJR3uyy0L6C9PWeV-KtTF51JhcOLKSCe3ZL7He3SlpN6dVOwxb2dfr95Wp4EojCVLEkOaGH0I9p7acJ1Zt4nPzqHhvuGFEOH7EfcxgScmqbUsuIcOykwiG)
 
+<br><br>
+
+### Token GBC <br>
+
+_“Inspiramo-nos no modelo de recompensa dos mineradores do Blockchain do Bitcoin (Proof-of-Work), que premia cada atividade de um colaborador de maneira justa e transparente. Os pontos são ganhos pelas atividades são lastreados ao fundo de contribuição da GOBlockchain que tem como origem todas atividades que são remuneradas e também investimentos. Além de possibilitar essa conversão a GOBlockchain almeja que todos seus projetos criados possam ser pagos com o GBC, assim os colaboradores podem utilizar ou vender no mercado"._
+<br><br>
+
+![](https://lh5.googleusercontent.com/B_syKibYJSnKF7BEq_psfSdF9L1gJKyvxp1VZ2s1743tUNF9Puw5setSyQ5JoZJDY2WE9RcR9Jad_7gIDWPiSG00tqN1uXlaEEgjMOBkmOv9jI1mss-yRrjU_i3JtsxFzqMEB0dz)
+<br><br>
+
+O fundador da GOBlockchain acredita que a única forma de competir com as empresas monopolistas da atualidade é mudando totalmente a maneira de criação para um formato onde todos ganham, gerando oportunidades de trabalho, ao passo em que se tornam altamente escaláveis.<br><br>
+
+![](http://codetrends.com.br/wp-content/uploads/2018/01/economia-descentralizada.jpg.jpg)
+<br><br>
+
+A empresa tem planos de encerrar 2019 com 150% de crescimento em relação ao primeiro ano de atuação.<br><br>
+
+Segundo estudo do Fórum Econômico Mundial, cerca de 10% do PIB global estará em Blockchain até o ano de 2027. Queremos ajudar o Brasil a se posicionar como referência de mão de obra especializada em Blockchain e plataformas DLT”, afirma o fundador.<br><br><br>
+
+### Informações para a imprensa
+
+
+_Renata Viana_
+
+13 – 99720-7364
+
+renfviana@gmail.com
+
+ 
