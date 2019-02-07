@@ -1,4 +1,8 @@
+<br>
 
+![](https://camo.githubusercontent.com/ca1d109e25c6845f1035900e2b929f128c062d00/687474703a2f2f6972697362682e636f6d2e62722f77702d636f6e74656e742f75706c6f6164732f323031372f30392f626c6f636b636861696e2e6a7067)
+
+<br><br>
 ***
 
 *Esta página nos permite falar sobre como funciona o sistema de pontuação dos Colaboradores da GOBlockchain.*
