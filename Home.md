@@ -73,6 +73,15 @@ A empresa tem planos de encerrar 2019 com 150% de crescimento em relação ao pr
 
 Segundo estudo do Fórum Econômico Mundial, cerca de 10% do PIB global estará em Blockchain até o ano de 2027. Queremos ajudar o Brasil a se posicionar como referência de mão de obra especializada em Blockchain e plataformas DLT”, afirma o fundador.<br><br><br>
 
+## &nbsp;Quer participar da GO ?
+
+Acesse [o nosso site](https://www.goblockchain.io/) e clique em **quero participar.**
+
+<br>
+## &nbsp;Dúvidas ou Sugestões?
+
+[Entre em contato e vamos conversar.](https://www.goblockchain.io/)
+<br>
 ### Informações para a imprensa
 
 
