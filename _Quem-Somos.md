@@ -11,5 +11,7 @@
 <br><br>
 
 A GOBlockchain, startup de tecnologia especializada em Blockchain e plataformas DLT, chega ao mercado com uma proposta inovadora: atuar em um modelo de governança horizontal e transparente, seguindo os fundamentos do próprio Blockchain como princípios de trabalho.
+
 <br>
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://guiadobitcoin.com.br/wp-content/uploads/2018/04/descentraliza%C3%A7%C3%A3o-guia-do-bitcoin-1.png)
