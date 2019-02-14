@@ -131,7 +131,9 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
     &nbsp;nas redes sociais<br> 
     &nbsp;&nbsp;da GO e
     Citação da GO em<br> &nbsp;&nbsp;artigos ou redes pessoais<br>
-    &nbsp;(por divulgação).
+    &nbsp;&nbsp;&nbsp;(por divulgação).<br><br>
+    &nbsp;&nbsp;<strong>Divulgação de conteúdos de &nbsp;&nbsp;parceiros</strong>.
+
   </td>
   <td>
     &nbsp;
@@ -163,10 +165,11 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
   <td>
   <br>
     &nbsp;&nbsp;<strong>MKT Divulgação Virtual da GO</strong><br>
-    &nbsp;&nbsp;Criação de conteúdos para<br>
+    &nbsp;&nbsp;* Criação de conteúdos para<br>
     &nbsp;&nbsp;divulgação nas redes sociais<br>
     &nbsp;&nbsp;website e mídias virtuais.<br>
-    &nbsp;&nbsp;Entrevistas não inclui artigos <br>
+    &nbsp;&nbsp;* Banners/logo<br>
+    &nbsp;&nbsp;* Entrevistas, não inclui artigos <br>
     &nbsp;&nbsp;<strong>MKT Divulgação Corporate</strong><br>
     &nbsp;&nbsp;Visitas presenciais
    <br><br>
@@ -207,12 +210,8 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
      <br><br>
     </td>
     <td>
-       &nbsp;&nbsp;&nbsp;&nbsp;<strong>Evangelização</strong><br>
-       &nbsp;&nbsp;Produção de Artigos.<br>
-       &nbsp;&nbsp;Publicação no <br>
-       &nbsp;&nbsp;medium da GO.<br>
-       &nbsp;&nbsp;Publicação em redes<br>
-       &nbsp;&nbsp;pessoais.
+      &nbsp;<strong>Evangelização</strong><br>
+      &nbsp;textos para site/readme<br>
    </td>
    <td>
        &nbsp;
@@ -221,7 +220,7 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
       &nbsp;&nbsp;<strong>Desenvolvimento</strong> &nbsp;<br>
       &nbsp;&nbsp;Front-End Web e<br>
       &nbsp;&nbsp;Mobile<br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Funding</strong><br>
+      &nbsp;&nbsp;<strong>Funding</strong><br>
       &nbsp;&nbsp;Captação de recursos<br>
       &nbsp;&nbsp;Até R$10.000
 
@@ -242,7 +241,9 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
       &nbsp;&nbsp;apresentações &nbsp;&nbsp;institucionais.<br>
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Email-Mkt</strong><br>
       &nbsp;&nbsp;Criação e disparo.<br>
-      &nbsp;&nbsp;Manutenção da lista.
+      &nbsp;&nbsp;Manutenção da lista.<br>
+       &nbsp;<strong>Criação de documentos<br> &nbsp;&nbsp; internos</strong><br>
+       &nbsp;&nbsp;Pequenos<br>  
   </td>
   <td>
       &nbsp;&nbsp;&nbsp;<strong>Evangelização</strong><br>
@@ -268,14 +269,16 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
   <td>
   <br>
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;UX<br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Scrum Master</strong><br>
+      &nbsp;&nbsp;&nbsp;<strong>Scrum Master</strong><br>
       &nbsp;&nbsp;Criação Trello e canal<br>
       &nbsp;&nbsp;Slack.&nbsp;<br>
       &nbsp;&nbsp;Gestão das atividades<br>
       &nbsp;&nbsp;no Trello e comunicações &nbsp;&nbsp;da equipe.<br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Funding</strong><br>
+      &nbsp;&nbsp;&nbsp;<strong>Funding</strong><br>
       &nbsp;&nbsp;Captação de recursos<br>
       &nbsp;&nbsp;Até R$50.000.<br>
+      &nbsp;&nbsp;<strong>Desenvolvimento</strong><br>
+      &nbsp;&nbsp;&nbsp;Prototipos.
    <br>
   </td>
 </tr>
@@ -284,19 +287,25 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8
   </td>
   <td>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Website</strong><br>
-      &nbsp;&nbsp;Concepção e criação do site.
-      &nbsp;&nbsp;&nbsp;&nbsp;<strong>Governança</strong><br>
-      &nbsp;&nbsp;Revisão e atualização de processos<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;<strong>Website</strong><br>
+      &nbsp;&nbsp;&nbsp;Concepção e criação do site.
+      &nbsp;&nbsp;&nbsp;<strong>Governança</strong><br>
+      &nbsp;&nbsp;Revisão e atualização de<br> &nbsp;&nbsp;processos<br>
       &nbsp;&nbsp;e documentos existentes.
   </td>
   <td>
-     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Cursos</strong><br>
+     &nbsp;&nbsp;&nbsp;<strong>Cursos</strong><br>
      &nbsp;&nbsp;Preparação e<br>
      &nbsp;&nbsp;realização de cursos<br>
      &nbsp;&nbsp;pagos presenciais<br>
      &nbsp;&nbsp;ou online<br>
-     &nbsp;(por ocorrência a &nbsp;&nbsp;cada 8h).
+     &nbsp;(por ocorrência a &nbsp;&nbsp;cada 8h).<br>
+     &nbsp;&nbsp;<strong>Evangelização</strong><br>
+       &nbsp;&nbsp;Produção de &nbsp;&nbsp;Artigos.<br>
+       &nbsp;&nbsp;Publicação no <br>
+       &nbsp;&nbsp;medium da GO.<br>
+       &nbsp;&nbsp;Publicação em &nbsp;&nbsp;redes<br>
+       &nbsp;&nbsp;pessoais.
 
   </td>
   <td>
@@ -322,7 +331,7 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
      &nbsp;&nbsp;&nbsp;&nbsp;13
   </td
   <td>
-      &nbsp;<strong>Governança</strong><br>
+      &nbsp;&nbsp;&nbsp;<strong>Governança</strong><br>
       &nbsp;&nbsp;Criação de processos.<br>
       &nbsp;&nbsp;Elaboração de documentação.<br>
       &nbsp;&nbsp;Teste ferramentas.<br>
@@ -334,7 +343,7 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
       &nbsp;&nbsp;inclusive redes sociais.<br><br>
   </td>
   <td>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Meetups</strong><br>
+      &nbsp;&nbsp;&nbsp;<strong>Meetups</strong><br>
       &nbsp;&nbsp;Organização e<br>
       &nbsp;&nbsp;realização<br>
       &nbsp;&nbsp;de eventos gratuitos<br>
@@ -350,22 +359,23 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
        &nbsp;&nbsp;Comercial e<br>
        &nbsp;&nbsp;Contratos<br>
        &nbsp;(por ocorrência).<br>
-       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Team Leader</strong><br>
+       &nbsp;&nbsp;<strong>Team Leader</strong><br>
        &nbsp;&nbsp;Projeto Simples,<br>
        &nbsp;&nbsp;Até 2 meses<br>
        &nbsp;&nbsp;e até 10 pessoas.
-       &nbsp;&nbsp;&nbsp;<strong>Arquitetura</strong><br>
+       &nbsp;&nbsp;<strong>Arquitetura</strong><br>
        &nbsp;&nbsp;de Solução,<br>
        &nbsp;&nbsp;produção<br>
        &nbsp;&nbsp;ou análise de<br>
        &nbsp;&nbsp;artefatos.<br>
+        &nbsp;&nbsp;<strong>Contratos</strong>
      <br>
   </td>
   <td>
       &nbsp;&nbsp;<strong>Desenvolvimento</strong><br>
       &nbsp;&nbsp;dApss médio<br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Funding</strong><br>
-      &nbsp;&nbsp;Captação de recursos<br>
+      &nbsp;&nbsp;&nbsp;<strong>Funding</strong><br>
+      &nbsp;&nbsp;Captação de &nbsp;&nbsp;recursos<br>
       &nbsp;&nbsp;Até R$100.000.
 
   </td>
