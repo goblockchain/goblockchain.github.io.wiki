@@ -24,6 +24,8 @@ _Auxiliar os colaboradores da GoBlockchain que desejam ser instrutores na GOEduc
 ***
 <br><br>
 
+_Saiba mais sobre  **GOEducation** na  página ao lado.<br><br>_
+
 ## Como ser um instrutor na GOEducation?<br>
 
 Para ser um instrutor na GOEducation é necessário que você seja um colaborador da GOBlockchain. 
