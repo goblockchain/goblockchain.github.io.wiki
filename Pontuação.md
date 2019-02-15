@@ -112,7 +112,7 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
 
 
 
-<table width="1100" border="4">
+<table width="1050" border="4" style="margin-left: 15vmin">
 
 <tr>
   <th><br>
