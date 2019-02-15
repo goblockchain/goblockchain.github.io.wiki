@@ -127,11 +127,13 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
 <tr>
   <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1</td>
   <td>
-    &nbsp;&nbsp;<strong>MKT Divulgação Virtual da GO</strong>&nbsp;<br>&nbsp;&nbsp;Publicação
-    &nbsp;nas redes sociais<br> 
-    &nbsp;&nbsp;da GO e
-    Citação da GO em<br> &nbsp;&nbsp;artigos ou redes pessoais<br>
-    &nbsp;&nbsp;&nbsp;(por divulgação).<br><br>
+    &nbsp;&nbsp;<strong>MKT Divulgação Virtual da GO</strong>&nbsp;<br>
+    &nbsp;&nbsp;* Publicação
+    nas redes sociais<br> 
+    &nbsp;&nbsp;&nbsp;da GO e
+    Citação da GO em<br> &nbsp;&nbsp;&nbsp;artigos ou redes pessoais<br>
+    &nbsp;&nbsp;&nbsp;(por divulgação).<br>
+    &nbsp;&nbsp;* Publicidade em redes social<br>&nbsp;&nbsp;&nbsp;&nbsp;privada<br>
     &nbsp;&nbsp;<strong>Divulgação de conteúdos de &nbsp;&nbsp;parceiros</strong>.
 
   </td>
@@ -206,7 +208,9 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
        &nbsp;&nbsp;Criação e disponibilização de &nbsp;&nbsp;templates.<br>
        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>MKT Divulgação</strong><br>
        &nbsp;&nbsp;Criação de camisetas, cartões<br>
-       &nbsp;&nbsp;de visita.
+       &nbsp;&nbsp;de visita.<br>
+       &nbsp;&nbsp;<strong>Parcerias</strong><br>
+       &nbsp;&nbsp;Pequena
      <br><br>
     </td>
     <td>
@@ -244,6 +248,8 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
       &nbsp;&nbsp;Manutenção da lista.<br>
        &nbsp;<strong>Criação de documentos<br> &nbsp;&nbsp; internos</strong><br>
        &nbsp;&nbsp;Pequenos<br>  
+       &nbsp;&nbsp;<strong>Parcerias</strong><br>
+       &nbsp;&nbsp;Média
   </td>
   <td>
       &nbsp;&nbsp;&nbsp;<strong>Evangelização</strong><br>
@@ -255,7 +261,9 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
       &nbsp;&nbsp;Elaboração de<br>
       &nbsp;&nbsp;Calendário<br>
       &nbsp;&nbsp;Curadoria de<br>
-      &nbsp;&nbsp;Conteúdo.
+      &nbsp;&nbsp;Conteúdo.<br>
+      &nbsp;&nbsp;<strong>Cursos pagos</strong><br>
+      &nbsp;&nbsp;Pequenos - até 5 <br> &nbsp;&nbsp;pessoas
 
   </td>
   <td>
@@ -289,9 +297,16 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
   <td>
       &nbsp;&nbsp;&nbsp;&nbsp;<strong>Website</strong><br>
       &nbsp;&nbsp;&nbsp;Concepção e criação do site.
-      &nbsp;&nbsp;&nbsp;<strong>Governança</strong><br>
+      &nbsp;&nbsp;<strong>Governança</strong><br>
       &nbsp;&nbsp;Revisão e atualização de<br> &nbsp;&nbsp;processos<br>
-      &nbsp;&nbsp;e documentos existentes.
+      &nbsp;&nbsp;e documentos existentes.<br>
+      &nbsp;<strong>Criação de documentos </strong><br>
+      &nbsp;&nbsp;&nbsp;&nbsp; Médios.<br>
+      &nbsp;&nbsp;<strong>Parcerias </strong><br>
+      &nbsp;&nbsp; Grande<br>
+     &nbsp;<strong> Publicidade por terceiros</strong><br>
+     &nbsp;&nbsp;Pequena
+     
   </td>
   <td>
      &nbsp;&nbsp;&nbsp;<strong>Cursos</strong><br>
@@ -305,7 +320,14 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
        &nbsp;&nbsp;Publicação no <br>
        &nbsp;&nbsp;medium da GO.<br>
        &nbsp;&nbsp;Publicação em &nbsp;&nbsp;redes<br>
-       &nbsp;&nbsp;pessoais.
+       &nbsp;&nbsp;pessoais.<br>
+     &nbsp; <strong>Eventos realizados &nbsp;&nbsp;pela GO</strong><br>
+     &nbsp;&nbsp;Pequenos - até 10 <br>&nbsp;&nbsp; pessoas<br>
+     &nbsp;&nbsp;<strong>Cursos pagos</strong><br>
+     &nbsp;&nbsp;Médios - até 5 a 20 <br> &nbsp;&nbsp;pessoas<br>
+     &nbsp;&nbsp;<strong>Cursos gratuitos</strong><br>
+     &nbsp;&nbsp;Pequenos - até 5 <br> &nbsp;&nbsp;pessoas
+     
 
   </td>
   <td>
@@ -340,7 +362,9 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
       &nbsp;&nbsp;Pesquisa de Mercado<br>
       &nbsp;&nbsp;Curadoria de conteúdo em todas<br>
       &nbsp;&nbsp;as fontes de informação da GO,<br>
-      &nbsp;&nbsp;inclusive redes sociais.<br><br>
+      &nbsp;&nbsp;inclusive redes sociais.<br>
+      &nbsp;&nbsp;<strong>Publicidade por terceiros</strong> <br>
+     &nbsp;&nbsp;Médio<br>
   </td>
   <td>
       &nbsp;&nbsp;&nbsp;<strong>Meetups</strong><br>
@@ -348,7 +372,13 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
       &nbsp;&nbsp;realização<br>
       &nbsp;&nbsp;de eventos gratuitos<br>
       &nbsp;&nbsp;on line ou<br>
-      &nbsp;&nbsp;presenciais.
+      &nbsp;&nbsp;presenciais.<br>
+     &nbsp;&nbsp;<strong> Eventos realizados pela GO</strong><br>
+    &nbsp;&nbsp; Médios - até 10 a 30 pessoas<br>
+   &nbsp;&nbsp;<strong>Cursos pagos</strong><br>
+   &nbsp;&nbsp;Grandes - acima de 20<br>
+   &nbsp;&nbsp;<strong>Cursos gratuitos</strong><br>
+   &nbsp;&nbsp;Médios - até 5 a 20<br> &nbsp;&nbsp;pessoas.
 
   </td>
   <td>
@@ -388,11 +418,21 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Randing</strong><br>
        &nbsp;&nbsp;Registro de domínio<br>
        &nbsp;&nbsp;<strong>Parcerias Estratégicas</strong><br>
-       &nbsp;&nbsp;Contato e Negociação.
+       &nbsp;&nbsp;Contato e Negociação.<br>
+       &nbsp;&nbsp;<strong>Criação de documentos</strong><br>
+       &nbsp;&nbsp;&nbsp;Grandes<br>
+      &nbsp;&nbsp;<strong>Publicidade por terceiros</strong>
+      &nbsp;&nbsp;&nbsp;&nbsp;Grande
   </td>
   <td>
-     &nbsp;<strong>Trilha de inFormação</strong><br>
-     &nbsp;&nbsp;Criação.
+     &nbsp;<strong>Trilha de<br> &nbsp;inFormação</strong><br>
+     &nbsp;&nbsp;Criação.<br>
+    &nbsp;&nbsp;<strong>Eventos realizados<br> &nbsp;&nbsp;pela GO</strong><br>
+     &nbsp;Grandes - acima de<br> &nbsp;&nbsp; 30<br>
+    &nbsp;&nbsp;<strong>Vídeos no youtube<br> &nbsp;sobre Blockchain</strong><br>
+    &nbsp;&nbsp;<strong>Cursos gratuitos </strong><br>
+    &nbsp;&nbsp;Grandes - acima de <br>&nbsp;&nbsp;20 pessoas
+
 
   </td>
   <td>
@@ -406,7 +446,8 @@ _Atribuímos 13 pontos para esta atividade devido ao esforço do instrutor que i
       &nbsp;&nbsp;<strong>Arquitetura</strong><br>
       &nbsp;&nbsp;de Solução<br>
       &nbsp;&nbsp;Criação de solução.<br>
-    <br>
+      
+ 
   </td>
   <td>
       &nbsp;&nbsp;<strong>Product Owner</strong><br>
