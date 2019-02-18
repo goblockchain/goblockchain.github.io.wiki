@@ -124,7 +124,7 @@ A duração dos cursos é definida pelos colaboradores organizadores e podem ter
 
 ### Divulgação<br>
 
-_A estratégia de divulgação dos cursos é definida pelos colaboradores organizadores. _
+A estratégia de divulgação dos cursos é definida pelos colaboradores organizadores. 
 _Os cursos podem ser divulgados na página da GOBlockchain, em suas redes sociais, email-list_
 <br><br>
 
