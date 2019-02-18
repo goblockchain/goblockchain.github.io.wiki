@@ -143,7 +143,7 @@ A participação em um curso na **GOEducation** dará direito a um **Certificado
 ## Como funciona o financeiro da GOEducation?<br>
 ### Valor dos Cursos<br>
 
-Os valores dos cursos são definidos em conjunto pelos colaboradores organizadores. Incentivamos a prática de preços acessíveis inclusive** gratuitos**. <br><br>
+Os valores dos cursos são definidos em conjunto pelos colaboradores organizadores. Incentivamos a prática de preços acessíveis inclusive **gratuitos**. <br><br>
 ### Custos de organização<br>
 Os custos para organização, divulgação e realização do evento são de responsabilidade dos colaboradores organizadores, inclusive a remuneração dos instrutores e colaboradores. Tudo isso deve ser considerado na formação do preço.<br><br>
 ### Formas de Pagamento<br>
@@ -153,9 +153,9 @@ No caso de treinamentos in company, o pagamento pode ser feito diretamente na co
 Futuramente o pagamento deverá ser feito preferencialmente em **criptomoedas** **na wallet** **da GOEducation** para que os pagamentos sejam gerenciados via  smartcontract.<br><br>
 
 ### Remuneração dos Colaboradores Organizadores<br>
-De acordo com os princípios da GOBlockchain, os colaboradores organizadores controlam os custos e dividem a receita. A receita a ser dividida é o valor remanescente após pagamento de todos os custos e dos 15% da GOEducation. 
+De acordo com os princípios da GOBlockchain, os colaboradores organizadores controlam os custos e dividem a receita. A receita a ser dividida é o valor remanescente após pagamento de todos os custos e dos 15% da GOEducation. <br>
 A divisão é feita de acordo com a pontuação de cada colaborador obtida com a realização de atividades envolvidas na organização e realização do curso ou evento.
-<br>br>
+<br><br>
 ### Contribuição para GOEducation<br>
 
 Toda receita gerada com eventos e cursos deve reverter 15 % para carteira da GOEducation em Ether. É responsabilidade dos colaboradores organizadores promover o pagamento até que o processo seja automatizado por smartcontracts. O valor depositado na carteira da GOEducation forma um fundo de reserva cujo valor pode ser usado para remunerar atividades e colaboradores que ajudem a desenvolver a GOEducation. <br>
