@@ -176,10 +176,13 @@ A GOEducation foi concebida para **democratizar** **o acesso à educação**. O 
 ### Resultados
 <br>
 Os resultados são potencializados. As atividades são distribuídas pelos e para os colaboradores envolvidos, gerando pontos e reputação. Os custos são controlados e resultados são repartidos de forma transparente.<br><br>
-### Network Positivo<br>
-Formamos uma “rede” de pessoas e conhecimento composta por **profissionais multidisciplinares** dispostos a colaborar em benefício da comunidade e em sintonia especialmente com a 3a Lei do Paradigma da Abundância. 
+  
+ ### Network Positivo <br>
+Formamos uma “rede” de pessoas e conhecimento composta por profissionais multidisciplinares dispostos a colaborar em benefício da comunidade e em sintonia especialmente com a 3a Lei do Paradigma da Abundância. 
 <br><br>
-Saiba mais na página **Paradigma** **da** **Abundância**:<br><br>
+> Saiba mais na página Paradigma da Abundância:<br><br>
+
+
 
  # Como participar da GOEducation?<br><br>
 
