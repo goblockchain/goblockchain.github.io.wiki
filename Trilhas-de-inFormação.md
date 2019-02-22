@@ -15,7 +15,7 @@
 > Esse documento representa uma proposta de funcionamento. Estamos aprendendo e evoluindo o modelo de negócio da GoBlockchain. Como o próprio Blockchain "estamos em construção". Estamos abertos a sugestões. Vamos realizar os ajustes necessários que fizerem sentido para aprimorar nosso modelo de negócio. Ajude a construir um modelo de ensino descentralizado.
 
 ***
-
+<br><br>
 
 # Democratizando a Educação<b><br><br>
 
