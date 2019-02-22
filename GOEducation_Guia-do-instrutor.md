@@ -215,8 +215,19 @@ A reputação do colaborador é formada a partir da quantidade de tokens que ele
 * 5 	 &nbsp;Recompensa de 20 Tokens GBC<br><br>
 
 
-_Saiba mais na página  **Pontos e Reputação**_<br><br>
+_Saiba mais na página  **Pontuação**_<br><br>
 
+
+## &nbsp;Quer participar da GO ?
+
+Acesse [o nosso site](https://www.goblockchain.io/) e clique em **quero participar.**
+
+
+## &nbsp;Dúvidas ou Sugestões?
+
+[Entre em contato e vamos conversar.](https://www.goblockchain.io/)
+
+<br><br>
 
 ![](https://camo.githubusercontent.com/ab549f0b438ff501c490ee47774f23ae0d8eb4f7/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f313230302f312a4d4c7773477a6567784b57424b6778446b34397756412e6a706567)
 
