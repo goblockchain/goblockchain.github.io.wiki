@@ -3,14 +3,21 @@
 ![](https://www.astarlabs.com/wp-content/uploads/2018/10/blockchain-cadeia-de-blocos.jpg)
 
 <br><br>
+> # Impulsionando o conhecimento e aplicação <br>
+> # &nbsp;&nbsp;&nbsp;&nbsp;da tecnologia Blockchain!
+***
+<br><br>
+![](https://camo.githubusercontent.com/b423f2ca18236a55328ecb726024e6a1624328ce/68747470733a2f2f7777772e676f626c6f636b636861696e2e696f2f6170702f696d616765732f6c6f676f5f676f626c6f636b636861696e2e706e67)
+<br><br>
+![](https://camo.githubusercontent.com/846742a7848aa06d12ac3d45f82a01b4ef8480b6/687474703a2f2f692e696d6775722e636f6d2f50335966516f442e706e67)
+![](https://camo.githubusercontent.com/23c647815454015201d918d846e2b6852860c1ff/687474703a2f2f692e696d6775722e636f6d2f306f3438556f522e706e67)
+
+<br><br>
+
 > Esse documento representa uma proposta de funcionamento. Estamos aprendendo e evoluindo o modelo de negócio da GoBlockchain e assim como o próprio Blockchain "estamos em construção". Desta forma, estamos abertos a sugestões e vamos realizar os ajustes necessários que fizerem sentido para aprimorar nosso negócio. O modelo proposto está sendo testado e validado em testnet.
 ***
 
 
-
-> # Impulsionando o conhecimento e aplicação <br>
-> # &nbsp;&nbsp;&nbsp;&nbsp;da tecnologia Blockchain!
-***
 <br><br>
 
 ![](https://lh3.googleusercontent.com/mG66aHDi8j-6j36Qe6piM3dsszICOwZ1YVa_ASWOfxEZXzj45i4dL4Au7XUvqa-UogspZiBvBiipjfLCg94Tt0Z-SsUKtgL_3R8l6Pr8bs4cua38YQQQa47Ai6eaYqQzu35MpnXq)
