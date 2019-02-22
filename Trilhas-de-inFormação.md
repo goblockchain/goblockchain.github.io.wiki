@@ -151,6 +151,17 @@ Para se tornar um instrutor de uma Trilha de inFormação você precisará ser i
 _Acesse a página - &nbsp; **GOEducation**  - &nbsp;para ter mais informações._
 <br><br>
 
+## &nbsp;Quer participar da GO ?
+
+Acesse [o nosso site](https://www.goblockchain.io/) e clique em **quero participar.**
+
+
+## &nbsp;Dúvidas ou Sugestões?
+
+[Entre em contato e vamos conversar.](https://www.goblockchain.io/)
+
+<br><br>
+
 ![](https://docmanagement.com.br/wp-content/uploads/2018/05/blockchain-1.jpg)
 
 
