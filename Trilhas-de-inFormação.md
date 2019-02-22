@@ -2,6 +2,11 @@
 <br>![](https://cio.com.br/wp-content/uploads/sites/4/2019/01/shutterstock_1067053463.jpg)
 
 <br><br>
+> # Democratizando a Educação
+***
+
+
+<b><br><br>
 
 ![](https://camo.githubusercontent.com/b423f2ca18236a55328ecb726024e6a1624328ce/68747470733a2f2f7777772e676f626c6f636b636861696e2e696f2f6170702f696d616765732f6c6f676f5f676f626c6f636b636861696e2e706e67)
 
@@ -15,9 +20,9 @@
 > Esse documento representa uma proposta de funcionamento. Estamos aprendendo e evoluindo o modelo de negócio da GoBlockchain. Como o próprio Blockchain "estamos em construção". Estamos abertos a sugestões. Vamos realizar os ajustes necessários que fizerem sentido para aprimorar nosso modelo de negócio. Ajude a construir um modelo de ensino descentralizado.
 
 ***
-<br><br>
+<br><br><br>
 
-# Democratizando a Educação<b><br><br>
+
 
 ![](https://lh6.googleusercontent.com/K9O5M7_KSOgwpier4vKxg2NMjcr76dpG369gYBTP5cj7NCbLrtpnu20nmnxIN4cdsKzScccDYe6X99li9TL_OWQIYSwYd2STRtbm08b3NbE28-U_fg8hga4vBghH9mr8dNuT4AoP)
 
