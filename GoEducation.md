@@ -189,6 +189,18 @@ Formamos uma “rede” de pessoas e conhecimento composta por profissionais mul
 _Primeiro, colabore com a GOBlockchain. Seja um colaborador!_<br><br>
 Sendo um colaborador, você poderá ser um instrutor na GOEducation e precisa ter reputação interna. Dessa forma acreditamos manter a qualidade das aulas e comprometimento com a participação na organização.
 <br><br>
+
+## &nbsp;Quer participar da GO ?
+
+Acesse [o nosso site](https://www.goblockchain.io/) e clique em **quero participar.**
+
+
+## &nbsp;Dúvidas ou Sugestões?
+
+[Entre em contato e vamos conversar.](https://www.goblockchain.io/)
+
+<br><br>
+
 ![](https://iqglobal.intel.com/br/wp-content/uploads/sites/15//2017/10/Blockchain_header.jpg)
 
 
